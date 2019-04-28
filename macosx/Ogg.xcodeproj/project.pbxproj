@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 42;
+	objectVersion = 46;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,36 +11,49 @@
 		730F236409181A8D00AB638C /* framing.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236209181A8D00AB638C /* framing.c */; };
 		730F236709181ABE00AB638C /* ogg.h in Headers */ = {isa = PBXBuildFile; fileRef = 730F236509181ABE00AB638C /* ogg.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		730F236809181ABE00AB638C /* os_types.h in Headers */ = {isa = PBXBuildFile; fileRef = 730F236609181ABE00AB638C /* os_types.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		734FB2E70B18B36F00D561D7 /* bitwise.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236109181A8D00AB638C /* bitwise.c */; };
-		734FB2E80B18B36F00D561D7 /* framing.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236209181A8D00AB638C /* framing.c */; };
-		8D07F2BE0486CC7A007CD1D0 /* Ogg_Prefix.pch in Headers */ = {isa = PBXBuildFile; fileRef = 32BAE0B70371A74B00C91783 /* Ogg_Prefix.pch */; };
-		8D07F2C00486CC7A007CD1D0 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C1666FE841158C02AAC07 /* InfoPlist.strings */; };
+		D1BB6F31150E99EE00EF9400 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1BB6F30150E99EE00EF9400 /* Foundation.framework */; };
+		D1BB6F3F150E9A5000EF9400 /* bitwise.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236109181A8D00AB638C /* bitwise.c */; };
+		D1BB6F40150E9A5000EF9400 /* framing.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236209181A8D00AB638C /* framing.c */; };
+		D1F27989177A29F900E5C131 /* bitwise.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236109181A8D00AB638C /* bitwise.c */; };
+		D1F2798A177A29F900E5C131 /* framing.c in Sources */ = {isa = PBXBuildFile; fileRef = 730F236209181A8D00AB638C /* framing.c */; };
+		D1F2798C177A29F900E5C131 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1BB6F30150E99EE00EF9400 /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		089C1667FE841158C02AAC07 /* English */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		32BAE0B70371A74B00C91783 /* Ogg_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Ogg_Prefix.pch; sourceTree = "<group>"; };
 		730F236109181A8D00AB638C /* bitwise.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = bitwise.c; path = ../src/bitwise.c; sourceTree = SOURCE_ROOT; };
 		730F236209181A8D00AB638C /* framing.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = framing.c; path = ../src/framing.c; sourceTree = SOURCE_ROOT; };
 		730F236509181ABE00AB638C /* ogg.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = ogg.h; path = ../include/ogg/ogg.h; sourceTree = SOURCE_ROOT; };
 		730F236609181ABE00AB638C /* os_types.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = os_types.h; path = ../include/ogg/os_types.h; sourceTree = SOURCE_ROOT; };
-		734FB2E50B18B33E00D561D7 /* libogg.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libogg.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		8D07F2C70486CC7A007CD1D0 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		8D07F2C80486CC7A007CD1D0 /* Ogg.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ogg.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1681B8F18D764A40088FC68 /* iOS.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = iOS.xcconfig; path = ../xcconfig/iOS.xcconfig; sourceTree = "<group>"; };
+		D1681B9018D764A40088FC68 /* Mac.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Mac.xcconfig; path = ../xcconfig/Mac.xcconfig; sourceTree = "<group>"; };
+		D1BB6F2E150E99EE00EF9400 /* libogg.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libogg.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1BB6F30150E99EE00EF9400 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		D1F27994177A29F900E5C131 /* libogg.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libogg.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		734FB2E30B18B33E00D561D7 /* Frameworks */ = {
+		8D07F2C30486CC7A007CD1D0 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8D07F2C30486CC7A007CD1D0 /* Frameworks */ = {
+		D1BB6F2B150E99EE00EF9400 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D1BB6F31150E99EE00EF9400 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1F2798B177A29F900E5C131 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1F2798C177A29F900E5C131 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -51,7 +64,8 @@
 			isa = PBXGroup;
 			children = (
 				8D07F2C80486CC7A007CD1D0 /* Ogg.framework */,
-				734FB2E50B18B33E00D561D7 /* libogg.a */,
+				D1BB6F2E150E99EE00EF9400 /* libogg.a */,
+				D1F27994177A29F900E5C131 /* libogg.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -59,10 +73,12 @@
 		0867D691FE84028FC02AAC07 /* Ogg */ = {
 			isa = PBXGroup;
 			children = (
+				D1681B8818D764380088FC68 /* config */,
 				730F235F09181A3E00AB638C /* Headers */,
 				08FB77ACFE841707C02AAC07 /* Source */,
 				089C1665FE841158C02AAC07 /* Resources */,
 				0867D69AFE84028FC02AAC07 /* External Frameworks and Libraries */,
+				D1BB6F2F150E99EE00EF9400 /* Frameworks */,
 				034768DDFF38A45A11DB9C8B /* Products */,
 			);
 			name = Ogg;
@@ -78,8 +94,6 @@
 		089C1665FE841158C02AAC07 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				8D07F2C70486CC7A007CD1D0 /* Info.plist */,
-				089C1666FE841158C02AAC07 /* InfoPlist.strings */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
@@ -89,7 +103,6 @@
 			children = (
 				730F236109181A8D00AB638C /* bitwise.c */,
 				730F236209181A8D00AB638C /* framing.c */,
-				32BAE0B70371A74B00C91783 /* Ogg_Prefix.pch */,
 			);
 			name = Source;
 			sourceTree = "<group>";
@@ -103,49 +116,56 @@
 			name = Headers;
 			sourceTree = "<group>";
 		};
+		D1681B8818D764380088FC68 /* config */ = {
+			isa = PBXGroup;
+			children = (
+				D1681B8F18D764A40088FC68 /* iOS.xcconfig */,
+				D1681B9018D764A40088FC68 /* Mac.xcconfig */,
+				8D07F2C70486CC7A007CD1D0 /* Info.plist */,
+			);
+			name = config;
+			sourceTree = "<group>";
+		};
+		D1BB6F2F150E99EE00EF9400 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D1BB6F30150E99EE00EF9400 /* Foundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		734FB2E10B18B33E00D561D7 /* Headers */ = {
+		8D07F2BD0486CC7A007CD1D0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				730F236709181ABE00AB638C /* ogg.h in Headers */,
+				730F236809181ABE00AB638C /* os_types.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1BB6F2C150E99EE00EF9400 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8D07F2BD0486CC7A007CD1D0 /* Headers */ = {
+		D1F2798D177A29F900E5C131 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8D07F2BE0486CC7A007CD1D0 /* Ogg_Prefix.pch in Headers */,
-				730F236709181ABE00AB638C /* ogg.h in Headers */,
-				730F236809181ABE00AB638C /* os_types.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		734FB2E40B18B33E00D561D7 /* libogg (static) */ = {
+		8D07F2BC0486CC7A007CD1D0 /* ogg */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 734FB2ED0B18B3B900D561D7 /* Build configuration list for PBXNativeTarget "libogg (static)" */;
-			buildPhases = (
-				734FB2E10B18B33E00D561D7 /* Headers */,
-				734FB2E20B18B33E00D561D7 /* Sources */,
-				734FB2E30B18B33E00D561D7 /* Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "libogg (static)";
-			productName = ogg;
-			productReference = 734FB2E50B18B33E00D561D7 /* libogg.a */;
-			productType = "com.apple.product-type.library.static";
-		};
-		8D07F2BC0486CC7A007CD1D0 /* Ogg */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 730F235409181A3A00AB638C /* Build configuration list for PBXNativeTarget "Ogg" */;
+			buildConfigurationList = 730F235409181A3A00AB638C /* Build configuration list for PBXNativeTarget "ogg" */;
 			buildPhases = (
 				8D07F2BD0486CC7A007CD1D0 /* Headers */,
 				8D07F2BF0486CC7A007CD1D0 /* Resources */,
@@ -157,19 +177,56 @@
 			);
 			dependencies = (
 			);
-			name = Ogg;
+			name = ogg;
 			productInstallPath = "$(HOME)/Library/Frameworks";
 			productName = Ogg;
 			productReference = 8D07F2C80486CC7A007CD1D0 /* Ogg.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		D1BB6F2D150E99EE00EF9400 /* ogg (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1BB6F3D150E99EE00EF9400 /* Build configuration list for PBXNativeTarget "ogg (iOS)" */;
+			buildPhases = (
+				D1BB6F2A150E99EE00EF9400 /* Sources */,
+				D1BB6F2B150E99EE00EF9400 /* Frameworks */,
+				D1BB6F2C150E99EE00EF9400 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ogg (iOS)";
+			productName = libogg;
+			productReference = D1BB6F2E150E99EE00EF9400 /* libogg.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		D1F27987177A29F900E5C131 /* ogg (Mac) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1F2798E177A29F900E5C131 /* Build configuration list for PBXNativeTarget "ogg (Mac)" */;
+			buildPhases = (
+				D1F27988177A29F900E5C131 /* Sources */,
+				D1F2798B177A29F900E5C131 /* Frameworks */,
+				D1F2798D177A29F900E5C131 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ogg (Mac)";
+			productName = libogg;
+			productReference = D1F27994177A29F900E5C131 /* libogg.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
 		0867D690FE84028FC02AAC07 /* Project object */ = {
 			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0820;
+			};
 			buildConfigurationList = 730F235809181A3A00AB638C /* Build configuration list for PBXProject "Ogg" */;
-			compatibilityVersion = "Xcode 2.4";
+			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = English;
 			hasScannedForEncodings = 1;
 			knownRegions = (
@@ -180,8 +237,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8D07F2BC0486CC7A007CD1D0 /* Ogg */,
-				734FB2E40B18B33E00D561D7 /* libogg (static) */,
+				8D07F2BC0486CC7A007CD1D0 /* ogg */,
+				D1F27987177A29F900E5C131 /* ogg (Mac) */,
+				D1BB6F2D150E99EE00EF9400 /* ogg (iOS) */,
 			);
 		};
 /* End PBXProject section */
@@ -191,7 +249,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8D07F2C00486CC7A007CD1D0 /* InfoPlist.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -208,15 +265,6 @@
 /* End PBXRezBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		734FB2E20B18B33E00D561D7 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				734FB2E70B18B36F00D561D7 /* bitwise.c in Sources */,
-				734FB2E80B18B36F00D561D7 /* framing.c in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		8D07F2C10486CC7A007CD1D0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -226,152 +274,237 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D1BB6F2A150E99EE00EF9400 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1BB6F3F150E9A5000EF9400 /* bitwise.c in Sources */,
+				D1BB6F40150E9A5000EF9400 /* framing.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1F27988177A29F900E5C131 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1F27989177A29F900E5C131 /* bitwise.c in Sources */,
+				D1F2798A177A29F900E5C131 /* framing.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXVariantGroup section */
-		089C1666FE841158C02AAC07 /* InfoPlist.strings */ = {
-			isa = PBXVariantGroup;
-			children = (
-				089C1667FE841158C02AAC07 /* English */,
-			);
-			name = InfoPlist.strings;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
-
 /* Begin XCBuildConfiguration section */
-		730F235509181A3A00AB638C /* Debug */ = {
+		D186223114F9589A00639D7C /* App Store */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_32_64_BIT_PRE_XCODE_3_1)";
-				ARCHS_STANDARD_32_64_BIT_PRE_XCODE_3_1 = "x86_64 i386 ppc";
-				COPY_PHASE_STRIP = NO;
-				DYLIB_COMPATIBILITY_VERSION = 9.0.0;
-				DYLIB_CURRENT_VERSION = 9.1.0;
-				FRAMEWORK_VERSION = A;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_ENABLE_FIX_AND_CONTINUE = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = Ogg_Prefix.pch;
-				INFOPLIST_FILE = Info.plist;
-				INSTALL_PATH = /Library/Frameworks;
-				LD_DYLIB_INSTALL_NAME = "@rpath/$(EXECUTABLE_PATH)";
-				MACOSX_DEPLOYMENT_TARGET = 10.5;
-				PRODUCT_NAME = Ogg;
-				SDKROOT = macosx;
-				WRAPPER_EXTENSION = framework;
-				ZERO_LINK = YES;
-			};
-			name = Debug;
-		};
-		730F235609181A3A00AB638C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_32_64_BIT_PRE_XCODE_3_1)";
-				ARCHS_STANDARD_32_64_BIT_PRE_XCODE_3_1 = "x86_64 i386 ppc";
-				COPY_PHASE_STRIP = YES;
-				DYLIB_COMPATIBILITY_VERSION = 9.0.0;
-				DYLIB_CURRENT_VERSION = 9.1.0;
-				FRAMEWORK_VERSION = A;
-				GCC_ENABLE_FIX_AND_CONTINUE = NO;
 				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = Ogg_Prefix.pch;
-				INFOPLIST_FILE = Info.plist;
-				INSTALL_PATH = /Library/Frameworks;
-				LD_DYLIB_INSTALL_NAME = "@rpath/$(EXECUTABLE_PATH)";
-				MACOSX_DEPLOYMENT_TARGET = 10.5;
-				PRODUCT_NAME = Ogg;
-				SDKROOT = macosx;
-				WRAPPER_EXTENSION = framework;
-				ZERO_LINK = NO;
-			};
-			name = Release;
-		};
-		730F235909181A3A00AB638C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = __MACOSX__;
-				SDKROOT = /Developer/SDKs/MacOSX10.4u.sdk;
-			};
-			name = Debug;
-		};
-		730F235A09181A3A00AB638C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = (
-					ppc,
-					i386,
-				);
 				GCC_OPTIMIZATION_LEVEL = 3;
 				GCC_PREPROCESSOR_DEFINITIONS = __MACOSX__;
 				OTHER_CFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-ffast-math",
-					"-falign-loops=16",
 				);
-				SDKROOT = /Developer/SDKs/MacOSX10.4u.sdk;
+			};
+			name = "App Store";
+		};
+		D186223214F9589A00639D7C /* App Store */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B9018D764A40088FC68 /* Mac.xcconfig */;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_DYLIB_INSTALL_NAME = "@executable_path/../Frameworks/$(EXECUTABLE_PATH)";
+				PRODUCT_BUNDLE_IDENTIFIER = org.xiph.ogg;
+				PRODUCT_NAME = Ogg;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = framework;
+			};
+			name = "App Store";
+		};
+		D186223314F958A400639D7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = __MACOSX__;
+				OTHER_CFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-ffast-math",
+				);
 			};
 			name = Release;
 		};
-		734FB2EE0B18B3B900D561D7 /* Debug */ = {
+		D186223414F958A400639D7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B9018D764A40088FC68 /* Mac.xcconfig */;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_DYLIB_INSTALL_NAME = "@executable_path/../Frameworks/$(EXECUTABLE_PATH)";
+				PRODUCT_BUNDLE_IDENTIFIER = org.xiph.ogg;
+				PRODUCT_NAME = Ogg;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = framework;
+			};
+			name = Release;
+		};
+		D186223514F958AA00639D7C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				COPY_PHASE_STRIP = NO;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_ENABLE_FIX_AND_CONTINUE = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				INSTALL_PATH = /usr/local/lib;
-				PREBINDING = NO;
-				PRODUCT_NAME = ogg;
-				ZERO_LINK = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = __MACOSX__;
+				ONLY_ACTIVE_ARCH = YES;
 			};
 			name = Debug;
 		};
-		734FB2EF0B18B3B900D561D7 /* Release */ = {
+		D186223614F958AA00639D7C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B9018D764A40088FC68 /* Mac.xcconfig */;
 			buildSettings = {
-				COPY_PHASE_STRIP = YES;
-				GCC_ENABLE_FIX_AND_CONTINUE = NO;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
-				INSTALL_PATH = /usr/local/lib;
-				PREBINDING = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_DYLIB_INSTALL_NAME = "@executable_path/../Frameworks/$(EXECUTABLE_PATH)";
+				PRODUCT_BUNDLE_IDENTIFIER = org.xiph.ogg;
+				PRODUCT_NAME = Ogg;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = framework;
+			};
+			name = Debug;
+		};
+		D1BB6F39150E99EE00EF9400 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B8F18D764A40088FC68 /* iOS.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				"GCC_WARN_64_TO_32_BIT_CONVERSION[arch=*64]" = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				PRODUCT_NAME = ogg;
-				ZERO_LINK = NO;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D1BB6F3B150E99EE00EF9400 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B8F18D764A40088FC68 /* iOS.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				"GCC_WARN_64_TO_32_BIT_CONVERSION[arch=*64]" = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PRODUCT_NAME = ogg;
+				SKIP_INSTALL = YES;
 			};
 			name = Release;
+		};
+		D1BB6F3C150E99EE00EF9400 /* App Store */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B8F18D764A40088FC68 /* iOS.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				"GCC_WARN_64_TO_32_BIT_CONVERSION[arch=*64]" = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PRODUCT_NAME = ogg;
+				SKIP_INSTALL = YES;
+			};
+			name = "App Store";
+		};
+		D1F27990177A29F900E5C131 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B9018D764A40088FC68 /* Mac.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PRODUCT_NAME = ogg;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D1F27992177A29F900E5C131 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B9018D764A40088FC68 /* Mac.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PRODUCT_NAME = ogg;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		D1F27993177A29F900E5C131 /* App Store */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1681B9018D764A40088FC68 /* Mac.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PRODUCT_NAME = ogg;
+				SKIP_INSTALL = YES;
+			};
+			name = "App Store";
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		730F235409181A3A00AB638C /* Build configuration list for PBXNativeTarget "Ogg" */ = {
+		730F235409181A3A00AB638C /* Build configuration list for PBXNativeTarget "ogg" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				730F235509181A3A00AB638C /* Debug */,
-				730F235609181A3A00AB638C /* Release */,
+				D186223614F958AA00639D7C /* Debug */,
+				D186223414F958A400639D7C /* Release */,
+				D186223214F9589A00639D7C /* App Store */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		730F235809181A3A00AB638C /* Build configuration list for PBXProject "Ogg" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				730F235909181A3A00AB638C /* Debug */,
-				730F235A09181A3A00AB638C /* Release */,
+				D186223514F958AA00639D7C /* Debug */,
+				D186223314F958A400639D7C /* Release */,
+				D186223114F9589A00639D7C /* App Store */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		734FB2ED0B18B3B900D561D7 /* Build configuration list for PBXNativeTarget "libogg (static)" */ = {
+		D1BB6F3D150E99EE00EF9400 /* Build configuration list for PBXNativeTarget "ogg (iOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				734FB2EE0B18B3B900D561D7 /* Debug */,
-				734FB2EF0B18B3B900D561D7 /* Release */,
+				D1BB6F39150E99EE00EF9400 /* Debug */,
+				D1BB6F3B150E99EE00EF9400 /* Release */,
+				D1BB6F3C150E99EE00EF9400 /* App Store */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		D1F2798E177A29F900E5C131 /* Build configuration list for PBXNativeTarget "ogg (Mac)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1F27990177A29F900E5C131 /* Debug */,
+				D1F27992177A29F900E5C131 /* Release */,
+				D1F27993177A29F900E5C131 /* App Store */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
